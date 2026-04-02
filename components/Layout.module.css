@@ -1,0 +1,6 @@
+.main {
+  min-height: calc(100vh - 140px); /* 70px header + 70px footer approx */
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}

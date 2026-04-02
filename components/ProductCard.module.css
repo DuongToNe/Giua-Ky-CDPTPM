@@ -1,0 +1,92 @@
+.card {
+  border: 1px solid #eaeaea;
+  border-radius: 12px;
+  padding: 1rem;
+  background-color: #fff;
+  text-align: center;
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+  display: flex;
+  flex-direction: column;
+  height: 100%; /* Important for equal height */
+}
+
+.card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.imageWrapper {
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+.imagePlaceholder {
+  width: 100%;
+  height: 200px;
+  background-color: #f0f0f0;
+  border-radius: 8px;
+  /* Placeholder SVG */
+  background-image: url('data:image/svg+xml;charset=UTF-8,<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200"><rect width="200" height="200" fill="%23e0e0e0"/><text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-family="monospace" font-size="16px" fill="%23999">Product Image</text></svg>');
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.name {
+  font-size: 1.1rem;
+  font-weight: 600;
+  min-height: 44px; /* Max 2 lines for title */
+  margin-bottom: 0.5rem;
+}
+
+.price {
+  color: #d70018;
+  font-weight: bold;
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.rating {
+  margin-bottom: 1rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.5rem;
+  margin-top: auto; /* Push buttons to the bottom */
+}
+
+.detailsButton, .addButton {
+  padding: 0.75rem;
+  border: 1px solid;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.detailsButton {
+  background-color: transparent;
+  border-color: #ddd;
+  color: #333;
+}
+
+.detailsButton:hover {
+  background-color: #f8f8f8;
+}
+
+.addButton {
+  background-color: #4C83EA;
+  border-color: #4C83EA;
+  color: white;
+}
+
+.addButton:hover {
+  background-color: #3b71d6;
+  border-color: #3b71d6;
+}

@@ -1,0 +1,118 @@
+.floatingButton {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  background-color: #4C83EA;
+  color: white;
+  border: none;
+  border-radius: 50px;
+  padding: 1rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  z-index: 1001;
+  transition: transform 0.2s;
+}
+
+.floatingButton:hover {
+  transform: scale(1.05);
+}
+
+.chatWindow {
+  position: fixed;
+  bottom: 6rem;
+  right: 2rem;
+  width: 380px;
+  max-width: 90vw;
+  height: 500px;
+  max-height: 80vh;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+  display: flex;
+  flex-direction: column;
+  z-index: 1000;
+}
+
+.chatHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  border-bottom: 1px solid #eaeaea;
+  background-color: #f8f9fa;
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+}
+
+.chatHeader h3 {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.closeButton {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: #666;
+}
+
+.chatBody {
+  flex-grow: 1;
+  padding: 1rem;
+  overflow-y: auto;
+}
+
+.message {
+  margin-bottom: 1rem;
+  padding: 0.75rem 1rem;
+  border-radius: 18px;
+  max-width: 85%;
+  line-height: 1.4;
+}
+
+.message.user {
+  background-color: #4C83EA;
+  color: white;
+  border-bottom-right-radius: 4px;
+  margin-left: auto;
+}
+
+.message.ai {
+  background-color: #f1f1f1;
+  color: #333;
+  border-bottom-left-radius: 4px;
+  margin-right: auto;
+}
+
+.chatFooter {
+  display: flex;
+  padding: 1rem;
+  border-top: 1px solid #eaeaea;
+}
+
+.chatFooter input {
+  flex-grow: 1;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+}
+
+.chatFooter button {
+  background-color: #4C83EA;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  padding: 0 1.25rem;
+  margin-left: 0.5rem;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.chatFooter button:disabled {
+  background-color: #a9a9a9;
+  cursor: not-allowed;
+}

@@ -1,0 +1,139 @@
+/* styles/Cart.module.css */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.title {
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+}
+
+.cartLayout {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+.cartItem {
+  display: grid;
+  grid-template-columns: 100px 2fr 1fr 1fr 50px;
+  gap: 1rem;
+  align-items: center;
+  margin-bottom: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #eaeaea;
+}
+
+.itemImage {
+  width: 100px;
+  height: 100px;
+  background-color: #f0f0f0;
+  border-radius: 8px;
+}
+
+.itemDetails h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1.1rem;
+}
+
+.itemDetails p {
+  margin: 0;
+  color: #555;
+}
+
+.itemQuantity {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.itemQuantity button {
+  background: transparent;
+  border: none;
+  font-size: 1.2rem;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+}
+
+.itemQuantity span {
+  padding: 0 1rem;
+}
+
+.itemTotal {
+  font-weight: bold;
+  text-align: right;
+}
+
+.removeItem {
+  background: transparent;
+  border: none;
+  font-size: 1.5rem;
+  color: #888;
+  cursor: pointer;
+}
+
+.cartSummary {
+  border: 1px solid #eaeaea;
+  border-radius: 8px;
+  padding: 1.5rem;
+  position: sticky;
+  top: 90px; /* Header height + buffer */
+}
+
+.cartSummary h2 {
+  margin-top: 0;
+}
+
+.summaryRow, .summaryTotal {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+
+.summaryTotal {
+  font-size: 1.2rem;
+  font-weight: bold;
+  border-top: 1px solid #eaeaea;
+  padding-top: 1rem;
+}
+
+.checkoutButton {
+  width: 100%;
+  padding: 1rem;
+  background-color: #4C83EA;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.emptyCart {
+  text-align: center;
+  padding: 4rem 0;
+}
+
+.emptyCart p {
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+}
+
+.continueShopping {
+  padding: 1rem 2rem;
+  background-color: #4C83EA;
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+@media (max-width: 992px) {
+  .cartLayout {
+    grid-template-columns: 1fr;
+  }
+}

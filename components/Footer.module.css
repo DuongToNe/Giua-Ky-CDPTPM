@@ -1,0 +1,62 @@
+.footer {
+  background-color: #f8f9fa;
+  color: #333;
+  padding: 2rem 1rem;
+  border-top: 1px solid #eaeaea;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  padding-bottom: 2rem;
+}
+
+.info h3 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.links h4, .social h4 {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+.links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.links ul li a {
+  color: #333;
+  transition: color 0.2s;
+}
+
+.links ul li a:hover {
+  color: #4C83EA;
+}
+
+.socialIcons {
+  display: flex;
+  gap: 1rem;
+}
+
+.socialIcons a {
+  font-size: 1.5rem;
+  color: #333;
+  transition: color 0.2s;
+}
+
+.socialIcons a:hover {
+  color: #4C83EA;
+}
+
+.copyright {
+  text-align: center;
+  padding-top: 2rem;
+  border-top: 1px solid #eaeaea;
+  font-size: 0.9rem;
+  color: #666;
+}

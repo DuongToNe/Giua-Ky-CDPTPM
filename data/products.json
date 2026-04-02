@@ -1,0 +1,380 @@
+[
+  {
+    "id": 1,
+    "category": "iPhone",
+    "name": "iPhone 15 Pro Max",
+    "price": 29990000,
+    "rating": 4.9,
+    "image": "/images/iphone-15-pro-max.jpg",
+    "specs": {
+      "display": "6.7-inch Super Retina XDR",
+      "chip": "A17 Pro",
+      "camera": "Pro camera system (48MP Main)",
+      "battery": "Up to 29 hours video playback"
+    }
+  },
+  {
+    "id": 2,
+    "category": "iPhone",
+    "name": "iPhone 15",
+    "price": 22990000,
+    "rating": 4.8,
+    "image": "/images/iphone-15.jpg",
+    "specs": {
+      "display": "6.1-inch Super Retina XDR",
+      "chip": "A16 Bionic",
+      "camera": "Advanced dual-camera system (48MP Main)",
+      "battery": "Up to 20 hours video playback"
+    }
+  },
+  {
+    "id": 3,
+    "category": "Samsung",
+    "name": "Samsung Galaxy S24 Ultra",
+    "price": 31990000,
+    "rating": 4.9,
+    "image": "/images/s24-ultra.jpg",
+    "specs": {
+      "display": "6.8-inch Dynamic AMOLED 2X",
+      "chip": "Snapdragon 8 Gen 3 for Galaxy",
+      "camera": "200MP Wide-angle Camera",
+      "battery": "5000mAh"
+    }
+  },
+  {
+    "id": 4,
+    "category": "Samsung",
+    "name": "Samsung Galaxy Z Fold 5",
+    "price": 40990000,
+    "rating": 4.7,
+    "image": "/images/z-fold-5.jpg",
+    "specs": {
+      "display": "7.6-inch Main Display",
+      "chip": "Snapdragon 8 Gen 2 for Galaxy",
+      "camera": "50MP Wide-angle Camera",
+      "battery": "4400mAh"
+    }
+  },
+  {
+    "id": 5,
+    "category": "iPhone",
+    "name": "iPhone 16 Pro Max",
+    "price": 34990000,
+    "rating": 5.0,
+    "image": "/images/iphone-16-pro-max.jpg",
+    "specs": {
+      "display": "6.9-inch Super Retina XDR",
+      "chip": "A18 Pro",
+      "camera": "48MP Fusion & 48MP Ultra Wide",
+      "battery": "Up to 33 hours video playback"
+    }
+  },
+  {
+    "id": 6,
+    "category": "iPhone",
+    "name": "iPhone 16",
+    "price": 22990000,
+    "rating": 4.7,
+    "image": "/images/iphone-16.jpg",
+    "specs": {
+      "display": "6.1-inch Super Retina XDR",
+      "chip": "A18 Bionic",
+      "camera": "48MP Fusion Camera",
+      "battery": "Up to 22 hours video playback"
+    }
+  },
+  {
+    "id": 7,
+    "category": "Samsung",
+    "name": "Samsung Galaxy S25 Ultra",
+    "price": 33990000,
+    "rating": 5.0,
+    "image": "/images/s25-ultra.jpg",
+    "specs": {
+      "display": "6.9-inch Dynamic AMOLED 2X",
+      "chip": "Snapdragon 8 Elite",
+      "camera": "200MP Main & 50MP Periscope",
+      "battery": "5000mAh"
+    }
+  },
+  {
+    "id": 8,
+    "category": "Samsung",
+    "name": "Samsung Galaxy Z Fold 6",
+    "price": 43990000,
+    "rating": 4.8,
+    "image": "/images/z-fold-6.jpg",
+    "specs": {
+      "display": "7.6-inch Main Display",
+      "chip": "Snapdragon 8 Gen 3 for Galaxy",
+      "camera": "50MP Wide-angle Camera",
+      "battery": "4400mAh"
+    }
+  },
+  {
+    "id": 9,
+    "category": "iPhone",
+    "name": "iPhone 16 Pro",
+    "price": 28990000,
+    "rating": 4.9,
+    "image": "/images/iphone-16-pro.jpg",
+    "specs": {
+      "display": "6.3-inch Super Retina XDR",
+      "chip": "A18 Pro",
+      "camera": "48MP Ultra Wide & 5x Telephoto",
+      "battery": "Up to 27 hours video playback"
+    }
+  },
+  {
+    "id": 10,
+    "category": "Samsung",
+    "name": "Samsung Galaxy S25 Plus",
+    "price": 25990000,
+    "rating": 4.8,
+    "image": "/images/s25-plus.jpg",
+    "specs": {
+      "display": "6.7-inch Dynamic AMOLED 2X",
+      "chip": "Snapdragon 8 Elite",
+      "camera": "50MP Wide-angle Camera",
+      "battery": "4900mAh"
+    }
+  },
+  {
+    "id": 11,
+    "category": "iPhone",
+    "name": "iPhone 14",
+    "price": 16490000,
+    "rating": 4.6,
+    "image": "/images/iphone-14.jpg",
+    "specs": {
+      "display": "6.1-inch Super Retina XDR",
+      "chip": "A15 Bionic",
+      "camera": "12MP Dual-camera system",
+      "battery": "Up to 20 hours video playback"
+    }
+  },
+  {
+    "id": 12,
+    "category": "Samsung",
+    "name": "Samsung Galaxy A55 5G",
+    "price": 11490000,
+    "rating": 4.5,
+    "image": "/images/galaxy-a55.jpg",
+    "specs": {
+      "display": "6.6-inch Super AMOLED",
+      "chip": "Exynos 1480",
+      "camera": "50MP OIS Camera",
+      "battery": "5000mAh"
+    }
+  },
+  {
+    "id": 13,
+    "category": "Phụ kiện",
+    "name": "AirPods Pro Gen 2 (USB-C)",
+    "price": 6190000,
+    "rating": 4.9,
+    "image": "/images/airpods-pro-2.jpg",
+    "specs": {
+      "chip": "H2 chip",
+      "feature": "Active Noise Cancellation",
+      "battery": "Up to 30 hours with case"
+    }
+  },
+  {
+    "id": 14,
+    "category": "Phụ kiện",
+    "name": "Galaxy Buds3 Pro",
+    "price": 5490000,
+    "rating": 4.8,
+    "image": "/images/buds3-pro.jpg",
+    "specs": {
+      "feature": "Adaptive Noise Control",
+      "sound": "Hi-Fi 24-bit Audio",
+      "battery": "Up to 26 hours total"
+    }
+  },
+  {
+    "id": 15,
+    "category": "Phụ kiện",
+    "name": "Apple Watch Ultra 2",
+    "price": 21490000,
+    "rating": 4.9,
+    "image": "/images/apple-watch-ultra-2.jpg",
+    "specs": {
+      "display": "3000 nits Retina display",
+      "case": "Titanium 49mm",
+      "battery": "Up to 36 hours normal use"
+    }
+  },
+  {
+    "id": 16,
+    "category": "Phụ kiện",
+    "name": "Samsung Galaxy Watch Ultra",
+    "price": 16990000,
+    "rating": 4.8,
+    "image": "/images/galaxy-watch-ultra.jpg",
+    "specs": {
+      "display": "Sapphire Crystal",
+      "chip": "3nm Processor",
+      "durability": "10ATM & IP68"
+    }
+  },
+  {
+    "id": 17,
+    "category": "Phụ kiện",
+    "name": "Ốp lưng MagSafe Silicone iPhone 16",
+    "price": 1490000,
+    "rating": 4.7,
+    "image": "/images/magsafe-silicone.jpg",
+    "specs": {
+      "material": "Silicone",
+      "feature": "MagSafe Compatible",
+      "color": "Midnight"
+    }
+  },
+   {
+    "id": 18,
+    "category": "Phụ kiện",
+    "name": "Bao da S Pen Galaxy Z Fold 6",
+    "price": 2190000,
+    "rating": 4.6,
+    "image": "/images/z-fold-6.jpg",
+    "specs": {
+      "feature": "Includes Slim S Pen",
+      "design": "Built-in S Pen slot",
+      "material": "Eco-Leather"
+    }
+  },
+  {
+    "id": 19,
+    "category": "Phụ kiện",
+    "name": "Sạc MagSafe Charger",
+    "price": 1190000,
+    "rating": 4.8,
+    "image": "/images/magsafe-charger.jpg",
+    "specs": {
+      "output": "Up to 15W",
+      "connector": "USB-C",
+      "feature": "Magnetic Alignment"
+    }
+  },
+  {
+    "id": 20,
+    "category": "Phụ kiện",
+    "name": "Sạc nhanh 45W Samsung PD",
+    "price": 890000,
+    "rating": 4.8,
+    "image": "/images/samsung-45w-charger.jpg",
+    "specs": {
+      "output": "45W Super Fast Charging",
+      "compatibility": "S24/S25 Series",
+      "port": "USB-C"
+    }
+  },
+  {
+    "id": 21,
+    "category": "iPhone",
+    "name": "iPhone 15 Plus",
+    "price": 23990000,
+    "rating": 4.7,
+    "image": "/images/iphone-15-plus.jpg",
+    "specs": {
+      "display": "6.7-inch Super Retina XDR",
+      "chip": "A16 Bionic",
+      "camera": "48MP Main Camera",
+      "battery": "Up to 26 hours video playback"
+    }
+  },
+  {
+    "id": 22,
+    "category": "Samsung",
+    "name": "Samsung Galaxy S23 FE",
+    "price": 12990000,
+    "rating": 4.5,
+    "image": "/images/s23-fe.jpg",
+    "specs": {
+      "display": "6.4-inch Dynamic AMOLED",
+      "chip": "Exynos 2200",
+      "camera": "50MP High-resolution",
+      "battery": "4500mAh"
+    }
+  },
+  {
+    "id": 23,
+    "category": "Phụ kiện",
+    "name": "Apple Pencil Pro",
+    "price": 3490000,
+    "rating": 4.9,
+    "image": "/images/apple-pencil-pro.jpg",
+    "specs": {
+      "feature": "Squeeze gesture, Barrel roll",
+      "latency": "Imperceptible lag",
+      "connection": "Magnetic pairing"
+    }
+  },
+  {
+    "id": 24,
+    "category": "Phụ kiện",
+    "name": "Samsung SmartTag2",
+    "price": 790000,
+    "rating": 4.7,
+    "image": "/images/smarttag2.jpg",
+    "specs": {
+      "battery": "Up to 500 days",
+      "feature": "AR Finding",
+      "resistance": "IP67 Water/Dust"
+    }
+  },
+  {
+    "id": 25,
+    "category": "Phụ kiện",
+    "name": "Apple Watch Series 10",
+    "price": 10990000,
+    "rating": 4.9,
+    "image": "/images/apple-watch-10.jpg",
+    "specs": {
+      "display": "Wide-angle OLED",
+      "chip": "S10 SiP",
+      "feature": "Sleep Apnea detection"
+    }
+  },
+  {
+    "id": 26,
+    "category": "Phụ kiện",
+    "name": "Samsung Galaxy Watch 7",
+    "price": 7990000,
+    "rating": 4.7,
+    "image": "/images/galaxy-watch-7.jpg",
+    "specs": {
+      "chip": "3nm Processor",
+      "sensor": "BioActive Sensor",
+      "feature": "AI Health Monitoring"
+    }
+  },
+  {
+    "id": 27,
+    "category": "Phụ kiện",
+    "name": "Ví MagSafe FineWoven",
+    "price": 1690000,
+    "rating": 4.4,
+    "image": "/images/magsafe-wallet.jpg",
+    "specs": {
+      "material": "FineWoven",
+      "feature": "Find My support",
+      "capacity": "3 cards"
+    }
+  },
+  {
+    "id": 28,
+    "category": "Phụ kiện",
+    "name": "Đế sạc không dây đôi Samsung",
+    "price": 1550000,
+    "rating": 4.6,
+    "image": "/images/samsung-duo-charger.jpg",
+    "specs": {
+      "feature": "Charges 2 devices",
+      "output": "15W Fast Wireless",
+      "cooling": "Built-in fan"
+    }
+  }
+]
